@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/CMS/build",
+  "command": "C:\\MinGW\\bin\\g++.exe -DDEBUG @CMakeFiles/CMS.dir/includes_CXX.rsp  -Wall -Wextra -Wpedantic -g -g -O0 -DDEBUG -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles\\CMS.dir\\Course.cpp.obj -c D:\\CMS\\Course.cpp",
+  "file": "D:/CMS/Course.cpp",
+  "output": "CMakeFiles/CMS.dir/Course.cpp.obj"
+},
+{
+  "directory": "D:/CMS/build",
+  "command": "C:\\MinGW\\bin\\g++.exe -DDEBUG @CMakeFiles/CMS.dir/includes_CXX.rsp  -Wall -Wextra -Wpedantic -g -g -O0 -DDEBUG -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles\\CMS.dir\\CourseRepository.cpp.obj -c D:\\CMS\\CourseRepository.cpp",
+  "file": "D:/CMS/CourseRepository.cpp",
+  "output": "CMakeFiles/CMS.dir/CourseRepository.cpp.obj"
+},
+{
+  "directory": "D:/CMS/build",
+  "command": "C:\\MinGW\\bin\\g++.exe -DDEBUG @CMakeFiles/CMS.dir/includes_CXX.rsp  -Wall -Wextra -Wpedantic -g -g -O0 -DDEBUG -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles\\CMS.dir\\CourseService.cpp.obj -c D:\\CMS\\CourseService.cpp",
+  "file": "D:/CMS/CourseService.cpp",
+  "output": "CMakeFiles/CMS.dir/CourseService.cpp.obj"
+},
+{
+  "directory": "D:/CMS/build",
+  "command": "C:\\MinGW\\bin\\g++.exe -DDEBUG @CMakeFiles/CMS.dir/includes_CXX.rsp  -Wall -Wextra -Wpedantic -g -g -O0 -DDEBUG -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles\\CMS.dir\\CourseController.cpp.obj -c D:\\CMS\\CourseController.cpp",
+  "file": "D:/CMS/CourseController.cpp",
+  "output": "CMakeFiles/CMS.dir/CourseController.cpp.obj"
+},
+{
+  "directory": "D:/CMS/build",
+  "command": "C:\\MinGW\\bin\\g++.exe -DDEBUG @CMakeFiles/CMS.dir/includes_CXX.rsp  -Wall -Wextra -Wpedantic -g -g -O0 -DDEBUG -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles\\CMS.dir\\main.cpp.obj -c D:\\CMS\\main.cpp",
+  "file": "D:/CMS/main.cpp",
+  "output": "CMakeFiles/CMS.dir/main.cpp.obj"
+}
+]
